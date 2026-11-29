@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T15:32:56+00:00",
+  "updatedAt": "2026-11-29T15:35:21+00:00",
   "source": "Dripify Open API (aggregate campaign statistics)",
   "campaigns": [
     {
@@ -38,8 +38,8 @@
       "leadListsCount": 3,
       "active": true,
       "leadStatusBreakdown": {
-        "inProgress": 1,
-        "finished": 9,
+        "inProgress": 0,
+        "finished": 10,
         "failed": 2,
         "blacklisted": 0,
         "gettingReady": 0,
@@ -56,8 +56,8 @@
       "contactedLeads": 20,
       "acceptanceRate": 94.4,
       "acceptanceRateLeads": 17,
-      "replyRate": 50.0,
-      "replyRateLeads": 10,
+      "replyRate": 55.0,
+      "replyRateLeads": 11,
       "leadListsCount": 3,
       "active": true,
       "leadStatusBreakdown": {
