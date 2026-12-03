@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T02:33:34+00:00",
+  "updatedAt": "2026-12-03T07:24:03+00:00",
   "source": "Dripify Open API (aggregate campaign statistics)",
   "campaigns": [
     {
@@ -31,19 +31,19 @@
       "label": "AUMMIS Referrals",
       "totalLeads": 21,
       "contactedLeads": 19,
-      "acceptanceRate": 66.7,
-      "acceptanceRateLeads": 10,
+      "acceptanceRate": 73.3,
+      "acceptanceRateLeads": 11,
       "replyRate": 36.8,
       "replyRateLeads": 7,
       "leadListsCount": 3,
       "active": true,
       "leadStatusBreakdown": {
-        "inProgress": 0,
+        "inProgress": 1,
         "finished": 10,
         "failed": 2,
         "blacklisted": 0,
         "gettingReady": 0,
-        "waiting": 5,
+        "waiting": 4,
         "paused": 4,
         "uploading": 0,
         "transferred": 0
