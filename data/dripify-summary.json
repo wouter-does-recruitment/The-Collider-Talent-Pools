@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T07:24:03+00:00",
+  "updatedAt": "2026-12-04T14:52:36+00:00",
   "source": "Dripify Open API (aggregate campaign statistics)",
   "campaigns": [
     {
@@ -8,19 +8,19 @@
       "label": "Materials",
       "totalLeads": 46,
       "contactedLeads": 45,
-      "acceptanceRate": 63.4,
-      "acceptanceRateLeads": 26,
+      "acceptanceRate": 65.9,
+      "acceptanceRateLeads": 27,
       "replyRate": 37.8,
       "replyRateLeads": 17,
       "leadListsCount": 1,
       "active": true,
       "leadStatusBreakdown": {
-        "inProgress": 0,
+        "inProgress": 1,
         "finished": 17,
         "failed": 1,
         "blacklisted": 0,
         "gettingReady": 0,
-        "waiting": 15,
+        "waiting": 14,
         "paused": 13,
         "uploading": 0,
         "transferred": 0
