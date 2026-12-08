@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:36:47+00:00",
+  "updatedAt": "2026-12-08T18:28:49+00:00",
   "source": "Dripify Open API (aggregate campaign statistics)",
   "campaigns": [
     {
@@ -15,8 +15,8 @@
       "leadListsCount": 1,
       "active": true,
       "leadStatusBreakdown": {
-        "inProgress": 1,
-        "finished": 17,
+        "inProgress": 0,
+        "finished": 18,
         "failed": 1,
         "blacklisted": 0,
         "gettingReady": 0,
