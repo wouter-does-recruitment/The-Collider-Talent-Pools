@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:28:49+00:00",
+  "updatedAt": "2026-12-09T21:00:24+00:00",
   "source": "Dripify Open API (aggregate campaign statistics)",
   "campaigns": [
     {
@@ -33,8 +33,8 @@
       "contactedLeads": 19,
       "acceptanceRate": 73.3,
       "acceptanceRateLeads": 11,
-      "replyRate": 36.8,
-      "replyRateLeads": 7,
+      "replyRate": 42.1,
+      "replyRateLeads": 8,
       "leadListsCount": 3,
       "active": true,
       "leadStatusBreakdown": {
